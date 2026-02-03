@@ -1,0 +1,17 @@
+2026/02/03-22:54:45.149 7c94 Reusing MANIFEST C:\Users\ASSET 9\wa-bot\.wwebjs_auth\session-wa-bot-ultimate\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/03-22:54:45.150 7c94 Recovering log #32
+2026/02/03-22:54:45.264 7c94 Reusing old log C:\Users\ASSET 9\wa-bot\.wwebjs_auth\session-wa-bot-ultimate\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000032.log 
+2026/02/03-22:54:49.478 7c94 Level-0 table #39: started
+2026/02/03-22:54:49.530 7c94 Level-0 table #39: 1423758 bytes OK
+2026/02/03-22:54:49.532 7c94 Delete type=0 #32
+2026/02/03-22:54:49.539 7c94 Compacting 1@1 + 4@2 files
+2026/02/03-22:54:49.620 7c94 Generated table #40@1: 30025 keys, 2193493 bytes
+2026/02/03-22:54:49.707 7c94 Generated table #41@1: 19584 keys, 2208852 bytes
+2026/02/03-22:54:49.745 7c94 Generated table #42@1: 27313 keys, 644932 bytes
+2026/02/03-22:54:49.746 7c94 Compacted 1@1 + 4@2 files => 5047277 bytes
+2026/02/03-22:54:49.747 7c94 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/02/03-22:54:49.748 7c94 Delete type=2 #31
+2026/02/03-22:54:49.748 7c94 Delete type=2 #34
+2026/02/03-22:54:49.748 7c94 Delete type=2 #35
+2026/02/03-22:54:49.748 7c94 Delete type=2 #36
+2026/02/03-22:54:49.748 7c94 Delete type=2 #39
